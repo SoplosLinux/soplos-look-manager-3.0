@@ -770,14 +770,14 @@ soplos-look-manager-style-preview
  /usr/lib/x86_64-linux-gnu/libGLX.so
  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0
  /usr/lib/x86_64-linux-gnu/libKF6Archive.so.6
- /usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.30.0
- /usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.30.0
+ /usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.32.0
+ /usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.32.0
  /usr/lib/x86_64-linux-gnu/libKF6ConfigGui.so.6
- /usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.30.0
+ /usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.32.0
  /usr/lib/x86_64-linux-gnu/libKF6GuiAddons.so.6
  /usr/lib/x86_64-linux-gnu/libKF6I18n.so.6
- /usr/lib/x86_64-linux-gnu/libKF6Package.so.6.30.0
- /usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.30.0
+ /usr/lib/x86_64-linux-gnu/libKF6Package.so.6.32.0
+ /usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.32.0
  /usr/lib/x86_64-linux-gnu/libOpenGL.so
  /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.11.2
  /usr/lib/x86_64-linux-gnu/libQt6DBus.so.6

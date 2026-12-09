@@ -768,14 +768,14 @@ soplos-look-manager-style-preview: /lib/x86_64-linux-gnu/libproxy.so.1 \
   /usr/lib/x86_64-linux-gnu/libGLX.so \
   /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0 \
   /usr/lib/x86_64-linux-gnu/libKF6Archive.so.6 \
-  /usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.30.0 \
-  /usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.30.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.32.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.32.0 \
   /usr/lib/x86_64-linux-gnu/libKF6ConfigGui.so.6 \
-  /usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.30.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.32.0 \
   /usr/lib/x86_64-linux-gnu/libKF6GuiAddons.so.6 \
   /usr/lib/x86_64-linux-gnu/libKF6I18n.so.6 \
-  /usr/lib/x86_64-linux-gnu/libKF6Package.so.6.30.0 \
-  /usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.30.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6Package.so.6.32.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.32.0 \
   /usr/lib/x86_64-linux-gnu/libOpenGL.so \
   /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.11.2 \
   /usr/lib/x86_64-linux-gnu/libQt6DBus.so.6 \
@@ -953,13 +953,17 @@ CMakeFiles/soplos-look-manager-style-preview.dir/main.cpp.o:
 
 /usr/lib/x86_64-linux-gnu/libOpenGL.so:
 
-/usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.30.0:
+/usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.32.0:
+
+/usr/lib/x86_64-linux-gnu/libKF6Package.so.6.32.0:
 
 /usr/lib/x86_64-linux-gnu/libKF6I18n.so.6:
 
 /usr/lib/x86_64-linux-gnu/libKF6GuiAddons.so.6:
 
 /usr/lib/x86_64-linux-gnu/libKF6ConfigGui.so.6:
+
+/usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.32.0:
 
 /usr/lib/x86_64-linux-gnu/libgnutls.so.30:
 
@@ -1125,8 +1129,6 @@ deps/usr/lib/x86_64-linux-gnu/libkdecorations3private.so.6.7.4:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qscreen.h:
 
-/usr/lib/x86_64-linux-gnu/libKF6Package.so.6.30.0:
-
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qrgb.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qpolygon.h:
@@ -1182,8 +1184,6 @@ deps/usr/lib/x86_64-linux-gnu/libkdecorations3private.so.6.7.4:
 /usr/include/x86_64-linux-gnu/qt6/QtGui/QTransform:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/QPixmap:
-
-/usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.30.0:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QCheckBox:
 
@@ -1387,10 +1387,6 @@ deps/usr/lib/x86_64-linux-gnu/libkdecorations3private.so.6.7.4:
 
 deps/usr/include/KDecoration3/KDecoration3/Private/DecoratedWindowPrivate:
 
-/usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.30.0:
-
-/usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.30.0:
-
 /usr/lib/x86_64-linux-gnu/libc.so:
 
 /usr/lib/x86_64-linux-gnu/Scrt1.o:
@@ -1454,6 +1450,8 @@ deps/usr/include/KDecoration3/KDecoration3/Private/DecoratedWindowPrivate:
 /usr/include/KF6/KSvg/ksvg/svg.h:
 
 /usr/include/c++/16/bits/invoke.h:
+
+/usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.32.0:
 
 /usr/include/c++/16/bits/stdexcept_throw.h:
 
@@ -2234,6 +2232,8 @@ deps/usr/include/KDecoration3/kdecoration3/kdecoration3_export.h:
 /usr/include/c++/16/bits/basic_ios.h:
 
 /usr/include/x86_64-linux-gnu/bits/stdint-least.h:
+
+/usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.32.0:
 
 /usr/include/c++/16/bits/stl_list.h:
 

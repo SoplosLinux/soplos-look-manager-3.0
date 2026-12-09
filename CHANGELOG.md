@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.0.0-1] - 2026-12-09
+
+### Fixed
+
+- In virtual machines, with WebKitGTK 2.54 the window showed only the parts that changed, in pieces and flickering. Turning off the DMA-BUF renderer of WebKitGTK, which kept the window from staying blank on virtual GPUs, is what triggers this in 2.54. The renderer now stays on and uses shared memory instead of the graphics card (`WEBKIT_DMABUF_RENDERER_FORCE_SHM`). Either variable set by the user is respected.
+
+### Changed
+
+- New fixed header across the top of the window, under the window buttons, in the style of Soplos ISO Builder 3.0 and Soplos Kernel Installer 3.0. It holds the icon and the title of the page and it moves the window; the page scrolls under it.
+- New screenshots.
+
 ## [3.0.0] - 2026-11-16
 
 First stable release: the program is no longer in beta. The pages of `3.0.0-beta` were tried on a Plasma desktop, the Behavior and Rules pages included.

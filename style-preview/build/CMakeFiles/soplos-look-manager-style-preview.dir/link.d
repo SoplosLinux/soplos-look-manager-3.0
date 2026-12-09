@@ -5,16 +5,16 @@ soplos-look-manager-style-preview: \
   CMakeFiles/soplos-look-manager-style-preview.dir/main.cpp.o \
   /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.11.2 \
   /usr/lib/x86_64-linux-gnu/libQt6Quick.so.6.11.2 \
-  /usr/lib/x86_64-linux-gnu/libKF6Package.so.6.30.0 \
-  /usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.30.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6Package.so.6.32.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.32.0 \
   deps/usr/lib/x86_64-linux-gnu/libkdecorations3.so.6.7.4 \
   deps/usr/lib/x86_64-linux-gnu/libkdecorations3private.so.6.7.4 \
   /usr/lib/x86_64-linux-gnu/libQt6OpenGL.so.6.11.2 \
   /usr/lib/x86_64-linux-gnu/libQt6Qml.so.6.11.2 \
   /usr/lib/x86_64-linux-gnu/libQt6Network.so.6.11.2 \
-  /usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.30.0 \
-  /usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.30.0 \
-  /usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.30.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.32.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.32.0 \
+  /usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.32.0 \
   /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.11.2 \
   /usr/lib/x86_64-linux-gnu/libGLX.so \
   /usr/lib/x86_64-linux-gnu/libOpenGL.so \
@@ -154,9 +154,9 @@ CMakeFiles/soplos-look-manager-style-preview.dir/main.cpp.o:
 
 /usr/lib/x86_64-linux-gnu/libQt6Quick.so.6.11.2:
 
-/usr/lib/x86_64-linux-gnu/libKF6Package.so.6.30.0:
+/usr/lib/x86_64-linux-gnu/libKF6Package.so.6.32.0:
 
-/usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.30.0:
+/usr/lib/x86_64-linux-gnu/libKF6Svg.so.6.32.0:
 
 deps/usr/lib/x86_64-linux-gnu/libkdecorations3.so.6.7.4:
 
@@ -168,11 +168,11 @@ deps/usr/lib/x86_64-linux-gnu/libkdecorations3private.so.6.7.4:
 
 /usr/lib/x86_64-linux-gnu/libQt6Network.so.6.11.2:
 
-/usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.30.0:
+/usr/lib/x86_64-linux-gnu/libKF6CoreAddons.so.6.32.0:
 
-/usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.30.0:
+/usr/lib/x86_64-linux-gnu/libKF6ColorScheme.so.6.32.0:
 
-/usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.30.0:
+/usr/lib/x86_64-linux-gnu/libKF6ConfigCore.so.6.32.0:
 
 /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.11.2:
 
